@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Env files
+.env
+
+# VSCode settings
+.vscode/
+
+# Data files
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Model weights
+*.h5
+*.pth
+# Ignore large dataset zip files
+Dataset/archive.zip
+Dataset/License Plate Recognition.v1-raw-images.yolov8.zip
